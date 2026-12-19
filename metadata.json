@@ -1,0 +1,8 @@
+{
+  "name": "Remix 노진서 포트폴리오 | Jinseo Noh Portfolio",
+  "description": "부산외국어대학교 스마트융합보안전공 노진서의 AI 보안 및 시스템 보안 포트폴리오",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
